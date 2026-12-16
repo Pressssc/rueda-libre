@@ -27,3 +27,27 @@ al principio me salio estado 304 debido a la cache del navegador. Lo solucione a
 ### Aprendizaje
 
 Aprendi a conectar javascript con HTML, declarar constantes, hacer calculos y utilizar templates para mostrar resultados en consola
+
+## Día 2 
+
+**Reto:** Cotizador con reglas del negocio.
+
+**Rama:** feature/rl-cotizador-condicionales
+
+### ¿Qué hice?
+
+Convertí el cotizador de consola en un cotizador interactivo utilizando prompt y alert. Implementé condicionales para aplicar la promoción 2x1 en bicicletas urbanas los martes y el descuento del 20 % en bicicletas eléctricas de lunes a jueves.
+
+Utilicé switch para seleccionar las tarifas y do...while para realizar varias cotizaciones sin recargar la página.
+
+### Dificultades
+
+El programa rechazaba palabras escritas sin tildes. Lo solucioné normalizando las entradas para aceptar palabras con o sin tildes, mayúsculas y espacios adicionales.
+
+### Validaciones y pruebas
+
+Preparé pruebas para comprobar las promociones, las tarifas normales y el manejo de cantidades inválidas.
+
+### Aprendizaje
+
+Aprendí a utilizar condicionales, switch, ciclos y validaciones para aplicar reglas de negocio en JavaScript.
